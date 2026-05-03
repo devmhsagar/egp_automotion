@@ -1,0 +1,710 @@
+[
+  {
+    "command": "go_to_url",
+    "target": "https://www.eprocure.gov.bd/"
+  },
+  {
+    "command": "find_element_and_send_keys",
+    "by": "id",
+    "locator": "txtEmailId",
+    "keys": "msshantoenterprise62@gmail.com"
+  },
+  {
+    "command": "find_element_and_send_keys",
+    "by": "id",
+    "locator": "txtPassword",
+    "keys": "shanto1962"
+  },
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "btnLogin"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "popup_ok",
+    "timeout": 10
+  },
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "popup_ok"
+  },
+
+  {
+    "command": "mouse_hover_and_click",
+    "hover_by": "id",
+    "hover_locator": "headTabTender",
+    "click_by": "xpath",
+    "click_locator": "//a[@href='/tenderer/RestrictedTenders.jsp']"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "tenderId",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_send_keys",
+    "by": "id",
+    "locator": "tenderId",
+    "keys": "1258114"
+  },
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "btnSearch"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "xpath",
+    "locator": "//a[contains(@href,'TendererDashboard')]",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "(//a[contains(@href,'TendererDashboard')])[1]"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "hrfDeclaration",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "hrfDeclaration"
+  },
+
+  {
+    "command": "wait_for_milliseconds",
+    "duration": 1200
+  },
+
+  {
+    "command": "if_condition",
+    "condition": {
+      "command": "find_element",
+      "by": "id",
+      "locator": "btnAgree",
+      "optional": true
+    },
+    "commands": [
+      {
+        "command": "execute_script",
+        "script": "if (typeof __doPostBack === 'function') { __doPostBack('btnAgree',''); }"
+      },
+      {
+        "command": "wait_for_milliseconds",
+        "duration": 1500
+      }
+    ],
+    "else_commands": []
+  },
+
+  {
+    "command": "wait_for_milliseconds",
+    "duration": 800
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "hrfTendPrep"
+  },
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//tr[td[contains(text(),\"Tenderer's Quoted Price\")]]//a[contains(text(),'Fill')]"
+  },
+
+   {
+    "command": "wait_for_element",
+    "by": "xpath",
+    "locator": "//th[contains(text(),'Percentage')]",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_send_keys",
+    "by": "xpath",
+    "locator": "//th[contains(text(),'Percentage')]/ancestor::table//input[@type='text' and not(@readonly)]",
+    "keys": "-5"
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "sign"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "password",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_send_keys",
+    "by": "id",
+    "locator": "password",
+    "keys": "shanto1962"
+  },
+
+  {
+  "command": "find_element_and_click",
+  "by": "xpath",
+  "locator": "//button[.//span[text()='Verify Password']]"
+},
+
+  {
+    "command": "wait_for_milliseconds",
+    "duration": 1000
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "encrypt"
+  },
+
+  {
+    "command": "wait_for_milliseconds",
+    "duration": 1000
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "save"
+  }, 
+{
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//a[contains(@href,'action=Encrypt')]"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "decrypt",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "decrypt"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "password",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_send_keys",
+    "by": "id",
+    "locator": "password",
+    "keys": "shanto1962"
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//button[.//span[text()='Verify Password']]"
+  },
+
+{
+  "command": "wait_for_element",
+  "by": "id",
+  "locator": "encrypt",
+  "timeout": 10
+},
+{
+  "command": "scroll_to_element",
+  "by": "id",
+  "locator": "encrypt"
+},
+{
+  "command": "execute_script",
+  "script": "var btn = document.getElementById('encrypt'); if(btn){ btn.click(); }"
+},
+
+  {
+    "command": "wait_for_element",
+    "by": "xpath",
+    "locator": "//div[@id='myPanelDiv' and contains(@style,'display: block')]//div[contains(@class,'ui-dialog-buttonset')]//button[.//span[normalize-space()='Ok' or normalize-space()='OK']]",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//div[@id='myPanelDiv']//div[contains(@class,'ui-dialog-buttonset')]//button[.//span[normalize-space()='Ok' or normalize-space()='OK']]",
+    "optional": true
+  },
+
+  {
+    "command": "wait_for_milliseconds",
+    "duration": 300
+  },
+
+  {
+    "command": "execute_script",
+    "script": "var d=document.getElementById('myPanelDiv'); if(d){ var bs=d.getElementsByClassName('ui-dialog-buttonset'); if(bs && bs.length){ var btn=bs[0].getElementsByTagName('button')[0]; if(btn){ btn.click(); } } }"
+  },
+
+
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//tr[td[contains(text(),'Submission Letter')]]//a[contains(text(),'Fill')]"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "sign",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "sign"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "password",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_send_keys",
+    "by": "id",
+    "locator": "password",
+    "keys": "shanto1962"
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//button[.//span[text()='Verify Password']]"
+  },
+
+  {
+    "command": "wait_for_milliseconds",
+    "duration": 1000
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "encrypt"
+  },
+
+  {
+    "command": "wait_for_milliseconds",
+    "duration": 1000
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "save"
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//a[contains(@href,'action=Encrypt')]"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "decrypt",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "decrypt"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "password",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_send_keys",
+    "by": "id",
+    "locator": "password",
+    "keys": "shanto1962"
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//button[.//span[text()='Verify Password']]"
+  },
+
+{
+  "command": "wait_for_element",
+  "by": "id",
+  "locator": "encrypt",
+  "timeout": 10
+},
+{
+  "command": "scroll_to_element",
+  "by": "id",
+  "locator": "encrypt"
+},
+{
+  "command": "execute_script",
+  "script": "var btn = document.getElementById('encrypt'); if(btn){ btn.click(); }"
+},
+
+  {
+    "command": "wait_for_element",
+    "by": "xpath",
+    "locator": "//div[@id='myPanelDiv' and contains(@style,'display: block')]//div[contains(@class,'ui-dialog-buttonset')]//button[.//span[normalize-space()='Ok' or normalize-space()='OK']]",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//div[@id='myPanelDiv']//div[contains(@class,'ui-dialog-buttonset')]//button[.//span[normalize-space()='Ok' or normalize-space()='OK']]",
+    "optional": true
+  },
+
+  {
+    "command": "wait_for_milliseconds",
+    "duration": 300
+  },
+
+  {
+    "command": "execute_script",
+    "script": "var d=document.getElementById('myPanelDiv'); if(d){ var bs=d.getElementsByClassName('ui-dialog-buttonset'); if(bs && bs.length){ var btn=bs[0].getElementsByTagName('button')[0]; if(btn){ btn.click(); } } }"
+  },
+{
+  "command": "find_element_and_click",
+  "by": "xpath",
+  "locator": "//tr[td[contains(text(),\"Tenderer Information Form\")]]//a[contains(text(),'Fill')]"
+},
+
+{
+  "command": "wait_for_element",
+  "by": "xpath",
+  "locator": "//div[@id='divFormName' and contains(text(),'Tenderer Information Form')]",
+  "timeout": 15
+},
+{
+  "command": "execute_script",
+  "script": "var tables=document.querySelectorAll('tbody[id^=\"MainTable\"]'); for(var t=0;t<tables.length;t++){ var rows=tables[t].querySelectorAll('tr[id^=\"row\"]'); for(var r=0;r<rows.length;r++){ var fields=rows[r].querySelectorAll('input[type=\"text\"], textarea'); for(var i=0;i<fields.length;i++){ var field=fields[i]; var th=field.closest('td').cellIndex; var header=rows[r].parentElement.querySelectorAll('tr')[0].children[th].innerText.trim().toLowerCase(); if(header.indexOf('amount available')>-1){ field.value='0'; } else if(header.indexOf('no.')>-1 || header.indexOf('sl.')>-1){ field.value='1'; } else { field.value='See Map'; } field.dispatchEvent(new Event('change',{bubbles:true})); } } }"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "sign",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "sign"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "password",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_send_keys",
+    "by": "id",
+    "locator": "password",
+    "keys": "shanto1962"
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//button[.//span[text()='Verify Password']]"
+  },
+
+  {
+    "command": "wait_for_milliseconds",
+    "duration": 1000
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "encrypt"
+  },
+
+  {
+    "command": "wait_for_milliseconds",
+    "duration": 1000
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "save"
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//a[contains(@href,'action=Encrypt')]"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "decrypt",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "decrypt"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "password",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_send_keys",
+    "by": "id",
+    "locator": "password",
+    "keys": "shanto1962"
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//button[.//span[text()='Verify Password']]"
+  },
+
+{
+  "command": "wait_for_element",
+  "by": "id",
+  "locator": "encrypt",
+  "timeout": 10
+},
+{
+  "command": "scroll_to_element",
+  "by": "id",
+  "locator": "encrypt"
+},
+{
+  "command": "execute_script",
+  "script": "var btn = document.getElementById('encrypt'); if(btn){ btn.click(); }"
+},
+
+  {
+    "command": "wait_for_element",
+    "by": "xpath",
+    "locator": "//div[@id='myPanelDiv' and contains(@style,'display: block')]//div[contains(@class,'ui-dialog-buttonset')]//button[.//span[normalize-space()='Ok' or normalize-space()='OK']]",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//div[@id='myPanelDiv']//div[contains(@class,'ui-dialog-buttonset')]//button[.//span[normalize-space()='Ok' or normalize-space()='OK']]",
+    "optional": true
+  },
+
+  {
+    "command": "wait_for_milliseconds",
+    "duration": 300
+  },
+
+  {
+    "command": "execute_script",
+    "script": "var d=document.getElementById('myPanelDiv'); if(d){ var bs=d.getElementsByClassName('ui-dialog-buttonset'); if(bs && bs.length){ var btn=bs[0].getElementsByTagName('button')[0]; if(btn){ btn.click(); } } }"
+  },
+{
+  "command": "wait_for_element",
+  "by": "xpath",
+  "locator": "//tr[td[contains(.,'Personnel Information')]]//a[contains(.,'Fill')]",
+  "timeout": 10
+},
+{
+  "command": "find_element_and_click",
+  "by": "xpath",
+  "locator": "//tr[td[contains(.,'Personnel Information')]]//a[contains(.,'Fill')]"
+},
+{
+  "command": "execute_script",
+  "script": "var tables=document.querySelectorAll('tbody[id^=\"MainTable\"]'); for(var t=0;t<tables.length;t++){ var table=tables[t]; var headers=table.querySelectorAll('tr:first-child th'); var rows=table.querySelectorAll('tr[id^=\"row\"]'); for(var r=0;r<rows.length;r++){ var fields=rows[r].querySelectorAll('input[type=\"text\"], textarea'); for(var i=0;i<fields.length;i++){ var field=fields[i]; var td=field.closest('td'); if(!td) continue; var col=td.cellIndex; var header=''; if(headers[col]){ header=headers[col].innerText.trim().toLowerCase(); } if(header.indexOf('sr. no')>-1 || header.indexOf('sl. no')>-1 || header.indexOf('sr no')>-1){ field.value='1'; } else { field.value='See Map'; } field.dispatchEvent(new Event('input',{bubbles:true})); field.dispatchEvent(new Event('change',{bubbles:true})); } } }"
+},
+{
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "sign",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "sign"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "password",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_send_keys",
+    "by": "id",
+    "locator": "password",
+    "keys": "shanto1962"
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//button[.//span[text()='Verify Password']]"
+  },
+
+  {
+    "command": "wait_for_milliseconds",
+    "duration": 1000
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "encrypt"
+  },
+
+  {
+    "command": "wait_for_milliseconds",
+    "duration": 1000
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "save"
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//a[contains(@href,'action=Encrypt')]"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "decrypt",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "id",
+    "locator": "decrypt"
+  },
+
+  {
+    "command": "wait_for_element",
+    "by": "id",
+    "locator": "password",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_send_keys",
+    "by": "id",
+    "locator": "password",
+    "keys": "shanto1962"
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//button[.//span[text()='Verify Password']]"
+  },
+
+{
+  "command": "wait_for_element",
+  "by": "id",
+  "locator": "encrypt",
+  "timeout": 10
+},
+{
+  "command": "scroll_to_element",
+  "by": "id",
+  "locator": "encrypt"
+},
+{
+  "command": "execute_script",
+  "script": "var btn = document.getElementById('encrypt'); if(btn){ btn.click(); }"
+},
+
+  {
+    "command": "wait_for_element",
+    "by": "xpath",
+    "locator": "//div[@id='myPanelDiv' and contains(@style,'display: block')]//div[contains(@class,'ui-dialog-buttonset')]//button[.//span[normalize-space()='Ok' or normalize-space()='OK']]",
+    "timeout": 10
+  },
+
+  {
+    "command": "find_element_and_click",
+    "by": "xpath",
+    "locator": "//div[@id='myPanelDiv']//div[contains(@class,'ui-dialog-buttonset')]//button[.//span[normalize-space()='Ok' or normalize-space()='OK']]",
+    "optional": true
+  },
+
+  {
+    "command": "wait_for_milliseconds",
+    "duration": 300
+  },
+
+  {
+    "command": "execute_script",
+    "script": "var d=document.getElementById('myPanelDiv'); if(d){ var bs=d.getElementsByClassName('ui-dialog-buttonset'); if(bs && bs.length){ var btn=bs[0].getElementsByTagName('button')[0]; if(btn){ btn.click(); } } }"
+  },
+
+]
